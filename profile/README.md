@@ -1,16 +1,16 @@
 # SYSU-king
 
 <p align="center">
-  <em>Multi-Agent application engineering · 中山大学</em>
+  <em>一群 SYSU 学生的项目小组</em>
 </p>
 
 ---
 
 ## 关于我们
 
-SYSU-king 是一支多智能体（Multi-Agent）应用开发小组，关注大模型 Agent 在真实业务场景中的落地：从运行时编排、结构化产物持久化，到前端仪表盘的可视化消费。
+我们是一群中山大学的同学，平时一起折腾项目的地方 —— 既是代码仓库，也是大家共用的存储空间。
 
-我们更在意"跑通闭环"，而不只是做出 demo —— 一个 Agent 能稳定地产生、存下、并被页面正确消费的结果，才算完成。
+做的东西主要围绕多智能体（Multi-Agent）应用：从运行时编排、结构化产物持久化，到前端仪表盘的可视化消费。我们更在意"跑通闭环"，而不只是做出 demo —— 一个 Agent 能稳定地产出、存下、并被页面正确消费的结果，才算完成。
 
 ---
 
@@ -58,5 +58,5 @@ JavaScript · Python · Multi-Agent Sandbox
 ---
 
 <p align="center">
-  <sub>中山大学 · Sun Yat-sen University</sub>
+  <sub>一个学生项目小组 · 中山大学</sub>
 </p>
